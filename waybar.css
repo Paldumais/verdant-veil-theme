@@ -1,0 +1,58 @@
+* {
+  border: none;
+  box-shadow: none;
+  text-shadow: none;
+  background-image: none;
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  font-size: 13px;
+  min-height: 0;
+}
+
+window#waybar {
+  background: rgba(0, 53, 39, 0.88);
+  color: #FCF6EB;
+  border-bottom: 1px solid rgba(18, 91, 73, 0.75);
+}
+
+#waybar button {
+  background: none;
+  color: #FCF6EB;
+  border-radius: 6px;
+}
+
+#workspaces button {
+  color: #ECEABE;
+  margin: 3px 2px;
+  padding: 2px 8px;
+}
+
+#waybar button:hover, #workspaces button:hover {
+  background: #125B49;
+  color: #FCF6EB;
+}
+
+#workspaces button.active {
+  background: #AADD66;
+  color: #051914;
+  font-weight: bold;
+}
+
+#workspaces button.urgent, #waybar .urgent, #battery.critical {
+  background: #E06C5A;
+  color: #051914;
+  font-weight: bold;
+}
+
+#waybar .module { padding: 0 6px; }
+#waybar .muted, #network.disconnected, #window {
+  color: rgba(236, 234, 190, 0.75);
+}
+
+tooltip, menu {
+  background: #051914;
+  color: #FCF6EB;
+  border: 1px solid #125B49;
+  border-radius: 10px;
+}
+
+menuitem:hover { background: #125B49; color: #FCF6EB; }

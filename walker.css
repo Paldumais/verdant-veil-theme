@@ -1,0 +1,58 @@
+* {
+  all: unset;
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  font-size: 14px;
+}
+
+.box-wrapper, popover contents {
+  background: rgba(5, 25, 20, 0.94);
+  color: #FCF6EB;
+  border: 1px solid #125B49;
+  border-radius: 10px;
+  padding: 14px;
+}
+
+.input {
+  background: #003527;
+  color: #FCF6EB;
+  caret-color: #AADD66;
+  border: 2px solid #125B49;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+}
+
+.input:focus-within { border-color: #AADD66; }
+.input selection, .item-quick-activation {
+  background: #125B49;
+  color: #FCF6EB;
+}
+
+.item-box {
+  color: #FCF6EB;
+  border-left: 3px solid #051914;
+  border-radius: 6px;
+  padding: 9px 12px;
+}
+
+child:hover .item-box, row:hover .item-box { background: #003527; }
+child:selected .item-box, row:selected .item-box {
+  background: #125B49;
+  border-left: 3px solid #AADD66;
+  color: #FCF6EB;
+}
+
+.item-subtext, .input placeholder, .placeholder, .keybinds, .elephant-hint {
+  color: rgba(236, 234, 190, 0.75);
+  font-size: 12px;
+}
+
+.preview, .keybind-label {
+  background: #003527;
+  color: #FCF6EB;
+  border: 1px solid #125B49;
+  border-radius: 6px;
+  padding: 4px 8px;
+}
+
+.error { background: #E06C5A; color: #051914; padding: 8px; }

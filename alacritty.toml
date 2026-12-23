@@ -1,0 +1,77 @@
+[general]
+import = ["~/.config/omarchy/themes/verdant-cream/indexed/alacritty.toml"]
+
+[colors.primary]
+background = "#051914"
+foreground = "#FCF6EB"
+dim_foreground = "#ECEABE"
+bright_foreground = "#FCF6EB"
+
+[colors.cursor]
+cursor = "#AADD66"
+text = "#051914"
+
+[colors.vi_mode_cursor]
+cursor = "#AADD66"
+text = "#051914"
+
+[colors.selection]
+background = "#125B49"
+text = "#FCF6EB"
+
+[colors.search.matches]
+background = "#125B49"
+foreground = "#FCF6EB"
+
+[colors.search.focused_match]
+background = "#ECEABE"
+foreground = "#051914"
+
+[colors.hints.start]
+background = "#ECEABE"
+foreground = "#051914"
+
+[colors.hints.end]
+background = "#125B49"
+foreground = "#FCF6EB"
+
+[colors.footer_bar]
+background = "#003527"
+foreground = "#FCF6EB"
+
+[colors.line_indicator]
+background = "#003527"
+foreground = "#ECEABE"
+
+[bell]
+color = "#E06C5A"
+
+[colors.normal]
+black = "#051914"
+red = "#E06C5A"
+green = "#AADD66"
+yellow = "#ECEABE"
+blue = "#2E8B73"
+magenta = "#9AB87A"
+cyan = "#63B39B"
+white = "#ECEABE"
+
+[colors.bright]
+black = "#125B49"
+red = "#F28B7A"
+green = "#C2EC89"
+yellow = "#FCF6EB"
+blue = "#4CA991"
+magenta = "#B8D49A"
+cyan = "#88CCBA"
+white = "#FCF6EB"
+
+[colors.dim]
+black = "#051914"
+red = "#E06C5A"
+green = "#9AB87A"
+yellow = "#ECEABE"
+blue = "#2E8B73"
+magenta = "#B8D49A"
+cyan = "#63B39B"
+white = "#ECEABE"
