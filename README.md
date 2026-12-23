@@ -35,26 +35,6 @@ Upgrading from **Verdant Cream**? This installs a separate **Verdant Veil** entr
 
 No Lua ships with this version. The former `hyprland.lua` loader, Lua-based `hyprland.conf` and `neovim.lua` highlights were removed. The theme supplies no terminal startup configs, commands, plugins or keybindings. Optional styles only apply when the corresponding app loads them.
 
-## Review releases and updates
-
-Maintainers should publish signed, immutable release tags and the full commit ID. For example, use `v1.0.0` for a reviewed release. This is an example tag.
-
-The [native installer](https://github.com/basecamp/omarchy/blob/v4.6.2/bin/omarchy-theme-install) takes a repository URL and activates the default branch. It cannot pin a tag before activation. For a strict first-install pin, use the native installer with a trusted, frozen mirror whose default branch points to the reviewed commit. Keep the repository name unchanged.
-
-For later updates, switch to another theme first. In the installed Git checkout, substitute the actual release tag below. Verify the signing key fingerprint independently, compare the printed commit ID with the published ID, and review the file modes and full diff before proceeding.
-
-```sh
-cd ~/.config/omarchy/themes/verdant-veil
-git status --short
-git fetch origin tag v1.0.0
-git verify-tag v1.0.0
-git rev-parse 'v1.0.0^{commit}'
-git diff --summary HEAD v1.0.0
-git diff HEAD v1.0.0
-```
-
-Stop on verification failure, local changes or unexpected files. After approval, check out the verified full commit ID in that same checkout with `git switch --detach <verified-commit-id>`, then select Verdant Veil in Omarchy. Recheck the installed revision after any automated updates.
-
 ## Extended palette reference
 
 The original Alacritty, Ghostty and Kitty tables shared these colors. Each row starts with its first index and lists eight consecutive colors. This reference does not override terminal settings.
