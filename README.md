@@ -3,7 +3,10 @@
 A dark theme for **Omarchy 4.6.2** and **Hyprland 0.57.2**, based on Mindful Palettes No. 004.
 Cream text sits on deep green surfaces, with a thin lettuce-green accent marking focus.
 
-![Verdant Veil wallpaper with overlapping green glass ridges and a luminous horizon](backgrounds/verdant.png)
+![Verdant Veil desktop with Waybar, Neovim editing the Hyprland theme, and Fastfetch over the green ridge wallpaper](preview.png)
+
+This Hyprland screenshot shows a custom Waybar layout and two Alacritty windows.
+Neovim displays the theme's own `hyprland.conf`. Fastfetch uses an ASUS Vivobook S 14 OLED profile.
 
 [Download the 3840 × 2160 wallpaper](https://raw.githubusercontent.com/Paldumais/verdant-veil-theme/main/backgrounds/verdant.png)
 
