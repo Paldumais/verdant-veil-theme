@@ -3,9 +3,6 @@ background = "#003527"
 background-alpha = 0.88
 text = "#FCF6EB"
 active = "#E06C5A"
-size-horizontal = 30
-size-vertical = 32
-scale-with-font = true
 
 [hyprland]
 active-border = "rgba(aadd66ee) rgba(125b49ee) 45deg"
@@ -36,13 +33,6 @@ pressed-color = "#125B49"
 pressed-fill-alpha = 1.0
 selection-color = "#125B49"
 selection-fill-alpha = 1.0
-
-[spacing]
-scale = 1.0
-scale-with-font = true
-
-[font]
-base-size = 12
 
 [popups]
 background = "#003527"
