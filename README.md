@@ -12,23 +12,45 @@ Neovim displays the theme's own `hyprland.conf`. Fastfetch uses an ASUS Vivobook
 
 ## Install
 
-Verdant Veil uses the local theme name `verdant-cream`. Omarchy 4.6.2 filters
-Lua and terminal overrides from themes installed as Git repositories. For
-the full theme, [download the source archive](https://github.com/Paldumais/verdant-veil-theme/archive/refs/heads/main.tar.gz)
-and review the configuration files before activating them.
-
-From the folder containing `verdant-veil-theme-main.tar.gz`, run the following
-commands. If you already have a `verdant-cream` folder, back up any local edits first.
+The [installer](install.sh) adds **Verdant Cream** to the picker and activates
+it immediately. Review the [Hyprland](hyprland.conf) and [Neovim](neovim.lua)
+Lua files before installing. Run this from your home directory without `sudo`.
 
 ```bash
-theme="$HOME/.config/omarchy/themes/verdant-cream"
-mkdir -p "$theme"
-tar -xzf verdant-veil-theme-main.tar.gz --strip-components=1 -C "$theme"
+git clone https://github.com/Paldumais/verdant-veil-theme.git && ./verdant-veil-theme/install.sh
+```
+
+Omarchy 4.6.2 filters Lua and terminal settings when you use
+`omarchy-theme-install`. This script installs the full theme as a local copy
+in `~/.config/omarchy/themes/verdant-cream/`. Keep the checkout for updates.
+
+**Prefer to activate later?** Add `--no-activate` to the install command.
+You can also [download the ZIP](https://github.com/Paldumais/verdant-veil-theme/archive/refs/heads/main.zip),
+extract it, and run `bash install.sh --no-activate` inside the extracted folder.
+When you're ready, run
+
+```bash
 omarchy-theme-set verdant-cream
 ```
 
-Keep `indexed/` and `backgrounds/` inside the theme folder. The terminal palettes
-and Hyprlock backdrop use those paths.
+## Update or restore
+
+To update a Git installation, run this from your home directory.
+
+```bash
+git -C verdant-veil-theme pull --ff-only && ./verdant-veil-theme/install.sh
+```
+
+If the installed files differ, the installer saves the entire previous folder,
+including local edits, under `~/.config/omarchy/theme-backups/verdant-cream/`.
+To swap the installed copy with the latest backup and activate it, run
+
+```bash
+./verdant-veil-theme/install.sh --restore
+```
+
+To remove the installed theme, run `omarchy-theme-remove verdant-cream`.
+This leaves the checkout and backups in place.
 
 ## Omarchy
 
